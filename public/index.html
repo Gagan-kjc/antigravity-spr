@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Debugger Suite - Version Error Diagnostics & Resolution Portal</title>
+  <meta name="description" content="Advanced developer platform to analyze stack traces, review buggy vs. fixed source code, and download verified error-free executables.">
+  <!-- Google Fonts: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="background-glows">
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+    <div class="glow glow-3"></div>
+  </div>
+
+  <main class="app-container">
+    <!-- 1. Authentication Portal -->
+    <section id="auth-section" class="auth-card glass-panel">
+      <!-- Login View -->
+      <div id="login-view" class="auth-view active">
+        <div class="auth-header">
+          <div class="app-logo">
+            <span class="logo-icon">&#128736;</span>
+            <h1>Debugger Suite</h1>
+          </div>
+          <p class="auth-subtitle">Verify credentials to access diagnostic console</p>
+        </div>
+        
+        <form id="login-form" class="auth-form">
+          <div class="form-group">
+            <label for="login-username">Developer Username</label>
+            <input type="text" id="login-username" placeholder="e.g., admin_dev" required autocomplete="username">
+          </div>
+          
+          <div class="form-group">
+            <label for="login-password">Security Key / Password</label>
+            <input type="password" id="login-password" placeholder="••••••••" required autocomplete="current-password">
+          </div>
+
+          <div id="login-error" class="alert-message error-message hidden"></div>
+          
+          <button type="submit" id="btn-login-submit" class="btn btn-primary btn-glow">
+            <span>Authorize Session</span>
+          </button>
+        </form>
+        
+        <div class="auth-footer">
+          <p>New terminal operator? <button type="button" id="go-to-register" class="link-btn">Provision credentials</button></p>
+        </div>
+      </div>
+
+      <!-- Register View -->
+      <div id="register-view" class="auth-view">
+        <div class="auth-header">
+          <div class="app-logo">
+            <span class="logo-icon">&#128736;</span>
+            <h1>Provision Profile</h1>
+          </div>
+          <p class="auth-subtitle">Create security credentials in local database</p>
+        </div>
+        
+        <form id="register-form" class="auth-form">
+          <div class="form-group">
+            <label for="register-username">Choose Username</label>
+            <input type="text" id="register-username" placeholder="Letters and numbers only" required autocomplete="username">
+          </div>
+          
+          <div class="form-group">
+            <label for="register-password">Create Security Password</label>
+            <input type="password" id="register-password" placeholder="Minimum 6 characters" required autocomplete="new-password">
+          </div>
+
+          <div id="register-error" class="alert-message error-message hidden"></div>
+          <div id="register-success" class="alert-message success-message hidden"></div>
+          
+          <button type="submit" id="btn-register-submit" class="btn btn-secondary btn-glow">
+            <span>Register Profile</span>
+          </button>
+        </form>
+        
+        <div class="auth-footer">
+          <p>Already provisioned? <button type="button" id="go-to-login" class="link-btn">Return to authorization</button></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Main Dashboard (Hidden initially) -->
+    <section id="dashboard-section" class="dashboard-layout hidden">
+      <!-- Navbar / Top Header -->
+      <header class="dashboard-header glass-panel">
+        <div class="dashboard-logo">
+          <span class="logo-icon">&#9889;</span>
+          <h2>Diagnostic Command Console</h2>
+        </div>
+        <div class="user-profile">
+          <span class="status-indicator"></span>
+          <span id="user-display-name" class="user-name">Developer</span>
+          <button id="btn-logout" class="btn btn-logout-danger" title="Disconnect Session">
+            <span>Disconnect</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Main Panel Workspace -->
+      <div class="workspace-grid">
+        <!-- Sidebar Selector -->
+        <aside class="sidebar glass-panel">
+          <h3>Software Build Target</h3>
+          <p class="sidebar-help">Select a compiled version to inspect unhandled system errors.</p>
+          
+          <div class="version-select-container">
+            <label for="version-input">Build Target Version</label>
+            <div class="input-group">
+              <input type="text" id="version-input" placeholder="e.g., v1.0.0" autocomplete="off">
+              <button type="button" id="btn-load-version" class="btn btn-primary btn-small">Load</button>
+            </div>
+            <div id="version-input-error" class="input-error-msg hidden">Version not found. Try v1.0.0, v1.1.0, v2.0.0, or v3.0.0</div>
+          </div>
+
+          <div class="quick-links">
+            <h4>Session Diagnostics</h4>
+            <ul>
+              <li><span class="badge badge-online">MySQL Connected</span></li>
+              <li><span class="badge badge-active">.NET 9.0 Compiler Ready</span></li>
+            </ul>
+          </div>
+        </aside>
+
+        <!-- Main Workspace Area -->
+        <section class="main-content">
+          <!-- Empty State (Shown when no version is selected) -->
+          <div id="workspace-empty-state" class="empty-state glass-panel">
+            <div class="empty-icon">&#128269;</div>
+            <h3>No Active Build Selected</h3>
+            <p>Select a software version in the sidebar to review system crashes, isolate faults, and download compiled executable solutions.</p>
+          </div>
+
+          <!-- Diagnostic Workspace (Shown when a version is selected) -->
+          <div id="workspace-active-state" class="diagnostic-panel hidden">
+            <!-- 1. Crash Log Box -->
+            <div class="panel-section glass-panel error-section">
+              <div class="section-title">
+                <span class="dot-red"></span>
+                <h3>System Exception Crash Log</h3>
+              </div>
+              <div class="version-badge-display">Build Target: <span id="active-version-title" class="version-badge">v1.0.0</span></div>
+              
+              <div class="error-description-container">
+                <div class="error-meta">
+                  <span class="meta-label">Error Code:</span>
+                  <span id="error-code" class="meta-val">DIVIDE_BY_ZERO</span>
+                </div>
+                
+                <div class="error-log-box">
+                  <pre><code id="error-stack-trace">Exception in thread "main" java.lang.ArithmeticException: / by zero...</code></pre>
+                </div>
+                
+                <div class="error-explanation">
+                  <h4>Root Cause Analysis</h4>
+                  <p id="error-explanation-text">A brief breakdown of why this occurred.</p>
+                </div>
+              </div>
+
+              <div class="action-footer">
+                <button id="btn-find-solution" class="btn btn-primary btn-glow">
+                  <span>Diagnose & Find Solution</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- 2. Solution Reveal Box (Hidden initially) -->
+            <div id="solution-panel" class="panel-section glass-panel solution-section hidden fade-in">
+              <div class="section-title">
+                <span class="dot-green"></span>
+                <h3>Resolution & Single-File Binary Patch</h3>
+              </div>
+
+              <div class="solution-details">
+                <div class="solution-text-block">
+                  <h4>Fix Action Summary</h4>
+                  <p id="solution-explanation-text">Description of the code change implementation.</p>
+                </div>
+
+                <!-- Source Code Diff Viewer -->
+                <div class="diff-viewer">
+                  <h4>Source Code Diff Comparison</h4>
+                  <div class="diff-header">
+                    <span class="diff-file-name">Program.cs</span>
+                    <div class="diff-legend">
+                      <span class="legend-removed">- Removed</span>
+                      <span class="legend-added">+ Added</span>
+                    </div>
+                  </div>
+                  <div class="diff-content">
+                    <pre><code id="diff-code-block">Diff text goes here</code></pre>
+                  </div>
+                </div>
+
+                <!-- Full Code Accordion -->
+                <div class="full-code-accordion">
+                  <button type="button" id="btn-toggle-full-code" class="accordion-header">
+                    <span>View Full Patched Source Code (Program.cs)</span>
+                    <span id="accordion-arrow" class="accordion-arrow">&#9662;</span>
+                  </button>
+                  <div id="full-code-body" class="accordion-body hidden">
+                    <div class="code-body-actions">
+                      <button type="button" id="btn-copy-full-code" class="btn btn-secondary btn-small">
+                        <span>Copy Code</span>
+                      </button>
+                    </div>
+                    <pre><code id="full-code-block">Full source code goes here</code></pre>
+                  </div>
+                </div>
+
+                <!-- Executable Download Area -->
+                <div class="download-container">
+                  <div class="download-info">
+                    <h4>Verified Compilation Executable</h4>
+                    <p>Download the fully patched, compiled executable. Tested clean with no active crashes or runtime warnings.</p>
+                  </div>
+                  <a id="btn-download-exe" href="#" class="btn btn-success btn-glow download-action-btn" download>
+                    <span class="download-icon">&#128229;</span>
+                    <span>Download Patched Binary (.exe)</span>
+                  </a>
+                </div>
+
+                <!-- Interactive Web Terminal Emulator -->
+                <div class="terminal-container glass-panel">
+                  <div class="terminal-header">
+                    <div class="terminal-header-left">
+                      <div class="terminal-buttons">
+                        <span class="t-btn t-close"></span>
+                        <span class="t-btn t-min"></span>
+                        <span class="t-btn t-max"></span>
+                      </div>
+                      <span class="terminal-title">Patched Binary Shell - Sandbox Console</span>
+                    </div>
+                    <button type="button" id="btn-kill-terminal" class="btn btn-logout-danger btn-small hidden">Terminate Binary</button>
+                  </div>
+                  
+                  <div class="terminal-workspace">
+                    <div id="terminal-empty-state" class="terminal-empty">
+                      <div class="terminal-status-icon">&#128187;</div>
+                      <p>Inspect and run the patched binary on our secure backend host in real-time before saving it locally.</p>
+                      <button type="button" id="btn-start-terminal" class="btn btn-primary btn-glow">
+                        <span>Run Patched Binary in Web Console</span>
+                      </button>
+                    </div>
+                    
+                    <div id="terminal-active-state" class="terminal-active hidden">
+                      <div id="terminal-screen" class="terminal-screen"></div>
+                      <form id="terminal-input-form" class="terminal-input-form">
+                        <span class="prompt-arrow">&gt;</span>
+                        <input type="text" id="terminal-input" placeholder="Enter CLI commands/inputs here..." autocomplete="off">
+                      </form>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <p>Debugger Suite &copy; 2026. Security Audited Sandbox Environment.</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

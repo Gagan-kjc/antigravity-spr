@@ -1,0 +1,14 @@
+C:\Users\Gagan\Desktop\antigravity SPR\src\file_reader\bin\Release\net9.0\win-x64\file_reader.exe
+C:\Users\Gagan\Desktop\antigravity SPR\src\file_reader\bin\Release\net9.0\win-x64\file_reader.deps.json
+C:\Users\Gagan\Desktop\antigravity SPR\src\file_reader\bin\Release\net9.0\win-x64\file_reader.runtimeconfig.json
+C:\Users\Gagan\Desktop\antigravity SPR\src\file_reader\bin\Release\net9.0\win-x64\file_reader.dll
+C:\Users\Gagan\Desktop\antigravity SPR\src\file_reader\bin\Release\net9.0\win-x64\file_reader.pdb
+C:\Users\Gagan\Desktop\antigravity SPR\src\file_reader\obj\Release\net9.0\win-x64\file_reader.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Gagan\Desktop\antigravity SPR\src\file_reader\obj\Release\net9.0\win-x64\file_reader.AssemblyInfoInputs.cache
+C:\Users\Gagan\Desktop\antigravity SPR\src\file_reader\obj\Release\net9.0\win-x64\file_reader.AssemblyInfo.cs
+C:\Users\Gagan\Desktop\antigravity SPR\src\file_reader\obj\Release\net9.0\win-x64\file_reader.csproj.CoreCompileInputs.cache
+C:\Users\Gagan\Desktop\antigravity SPR\src\file_reader\obj\Release\net9.0\win-x64\file_reader.dll
+C:\Users\Gagan\Desktop\antigravity SPR\src\file_reader\obj\Release\net9.0\win-x64\refint\file_reader.dll
+C:\Users\Gagan\Desktop\antigravity SPR\src\file_reader\obj\Release\net9.0\win-x64\file_reader.pdb
+C:\Users\Gagan\Desktop\antigravity SPR\src\file_reader\obj\Release\net9.0\win-x64\file_reader.genruntimeconfig.cache
+C:\Users\Gagan\Desktop\antigravity SPR\src\file_reader\obj\Release\net9.0\win-x64\ref\file_reader.dll

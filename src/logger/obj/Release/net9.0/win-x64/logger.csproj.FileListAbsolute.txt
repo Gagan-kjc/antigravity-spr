@@ -1,0 +1,14 @@
+C:\Users\Gagan\Desktop\antigravity SPR\src\logger\bin\Release\net9.0\win-x64\logger.exe
+C:\Users\Gagan\Desktop\antigravity SPR\src\logger\bin\Release\net9.0\win-x64\logger.deps.json
+C:\Users\Gagan\Desktop\antigravity SPR\src\logger\bin\Release\net9.0\win-x64\logger.runtimeconfig.json
+C:\Users\Gagan\Desktop\antigravity SPR\src\logger\bin\Release\net9.0\win-x64\logger.dll
+C:\Users\Gagan\Desktop\antigravity SPR\src\logger\bin\Release\net9.0\win-x64\logger.pdb
+C:\Users\Gagan\Desktop\antigravity SPR\src\logger\obj\Release\net9.0\win-x64\logger.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Gagan\Desktop\antigravity SPR\src\logger\obj\Release\net9.0\win-x64\logger.AssemblyInfoInputs.cache
+C:\Users\Gagan\Desktop\antigravity SPR\src\logger\obj\Release\net9.0\win-x64\logger.AssemblyInfo.cs
+C:\Users\Gagan\Desktop\antigravity SPR\src\logger\obj\Release\net9.0\win-x64\logger.csproj.CoreCompileInputs.cache
+C:\Users\Gagan\Desktop\antigravity SPR\src\logger\obj\Release\net9.0\win-x64\logger.dll
+C:\Users\Gagan\Desktop\antigravity SPR\src\logger\obj\Release\net9.0\win-x64\refint\logger.dll
+C:\Users\Gagan\Desktop\antigravity SPR\src\logger\obj\Release\net9.0\win-x64\logger.pdb
+C:\Users\Gagan\Desktop\antigravity SPR\src\logger\obj\Release\net9.0\win-x64\logger.genruntimeconfig.cache
+C:\Users\Gagan\Desktop\antigravity SPR\src\logger\obj\Release\net9.0\win-x64\ref\logger.dll

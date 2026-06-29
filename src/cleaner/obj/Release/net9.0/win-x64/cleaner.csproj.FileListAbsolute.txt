@@ -1,0 +1,14 @@
+C:\Users\Gagan\Desktop\antigravity SPR\src\cleaner\bin\Release\net9.0\win-x64\cleaner.exe
+C:\Users\Gagan\Desktop\antigravity SPR\src\cleaner\bin\Release\net9.0\win-x64\cleaner.deps.json
+C:\Users\Gagan\Desktop\antigravity SPR\src\cleaner\bin\Release\net9.0\win-x64\cleaner.runtimeconfig.json
+C:\Users\Gagan\Desktop\antigravity SPR\src\cleaner\bin\Release\net9.0\win-x64\cleaner.dll
+C:\Users\Gagan\Desktop\antigravity SPR\src\cleaner\bin\Release\net9.0\win-x64\cleaner.pdb
+C:\Users\Gagan\Desktop\antigravity SPR\src\cleaner\obj\Release\net9.0\win-x64\cleaner.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Gagan\Desktop\antigravity SPR\src\cleaner\obj\Release\net9.0\win-x64\cleaner.AssemblyInfoInputs.cache
+C:\Users\Gagan\Desktop\antigravity SPR\src\cleaner\obj\Release\net9.0\win-x64\cleaner.AssemblyInfo.cs
+C:\Users\Gagan\Desktop\antigravity SPR\src\cleaner\obj\Release\net9.0\win-x64\cleaner.csproj.CoreCompileInputs.cache
+C:\Users\Gagan\Desktop\antigravity SPR\src\cleaner\obj\Release\net9.0\win-x64\cleaner.dll
+C:\Users\Gagan\Desktop\antigravity SPR\src\cleaner\obj\Release\net9.0\win-x64\refint\cleaner.dll
+C:\Users\Gagan\Desktop\antigravity SPR\src\cleaner\obj\Release\net9.0\win-x64\cleaner.pdb
+C:\Users\Gagan\Desktop\antigravity SPR\src\cleaner\obj\Release\net9.0\win-x64\cleaner.genruntimeconfig.cache
+C:\Users\Gagan\Desktop\antigravity SPR\src\cleaner\obj\Release\net9.0\win-x64\ref\cleaner.dll

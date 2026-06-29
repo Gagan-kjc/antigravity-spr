@@ -1,0 +1,14 @@
+C:\Users\Gagan\Desktop\antigravity SPR\src\calculator\bin\Release\net9.0\win-x64\calculator.exe
+C:\Users\Gagan\Desktop\antigravity SPR\src\calculator\bin\Release\net9.0\win-x64\calculator.deps.json
+C:\Users\Gagan\Desktop\antigravity SPR\src\calculator\bin\Release\net9.0\win-x64\calculator.runtimeconfig.json
+C:\Users\Gagan\Desktop\antigravity SPR\src\calculator\bin\Release\net9.0\win-x64\calculator.dll
+C:\Users\Gagan\Desktop\antigravity SPR\src\calculator\bin\Release\net9.0\win-x64\calculator.pdb
+C:\Users\Gagan\Desktop\antigravity SPR\src\calculator\obj\Release\net9.0\win-x64\calculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Gagan\Desktop\antigravity SPR\src\calculator\obj\Release\net9.0\win-x64\calculator.AssemblyInfoInputs.cache
+C:\Users\Gagan\Desktop\antigravity SPR\src\calculator\obj\Release\net9.0\win-x64\calculator.AssemblyInfo.cs
+C:\Users\Gagan\Desktop\antigravity SPR\src\calculator\obj\Release\net9.0\win-x64\calculator.csproj.CoreCompileInputs.cache
+C:\Users\Gagan\Desktop\antigravity SPR\src\calculator\obj\Release\net9.0\win-x64\calculator.dll
+C:\Users\Gagan\Desktop\antigravity SPR\src\calculator\obj\Release\net9.0\win-x64\refint\calculator.dll
+C:\Users\Gagan\Desktop\antigravity SPR\src\calculator\obj\Release\net9.0\win-x64\calculator.pdb
+C:\Users\Gagan\Desktop\antigravity SPR\src\calculator\obj\Release\net9.0\win-x64\calculator.genruntimeconfig.cache
+C:\Users\Gagan\Desktop\antigravity SPR\src\calculator\obj\Release\net9.0\win-x64\ref\calculator.dll

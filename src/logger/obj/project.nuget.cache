@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "ZRHz1Cl9WB0=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Gagan\\Desktop\\antigravity SPR\\src\\logger\\logger.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Gagan\\.nuget\\packages\\microsoft.net.illink.tasks\\9.0.17\\microsoft.net.illink.tasks.9.0.17.nupkg.sha512"
+  ],
+  "logs": []
+}
